@@ -22,12 +22,12 @@ This tutorial is for marketers and administrators who want to connect target acc
 >
 >The video uses an earlier workspace layout. The same creation components apply to the current workflow, but navigation and screen layouts can differ.
 
-This video includes:
+Included in this video:
 
 * Identify the three prerequisites: a roles template that defines purchase decision roles, a solution interest that connects an offering to that template, and an account audience that identifies target accounts.
 * Map a solution interest to an account audience and review the estimated number of buying groups before confirming creation.
 * Browse the resulting groups and use search and solution interest filters to find groups to review.
-* Open a buying group to inspect its members and their assigned roles.
+* Open a buying group and inspect its members and their assigned roles.
 * Compare membership with the associated roles template to identify missing stakeholders, such as influencers and practitioners.
 * Interpret completeness using the template's role contributions and required member counts, rather than the total number of people in the group.
 * Review creation jobs from the **Buying Group Creation Jobs** column for a solution interest. A job continues creating groups as new accounts enter its audience.
@@ -35,6 +35,6 @@ This video includes:
 
 In the recorded example, the _All Accounts_ audience contains 39 accounts. Mapping it to the _Luma Secure_ solution interest creates 39 buying groups, one per account. This count represents buying groups, not people, and is not a fixed product limit.
 
-The example group has two decision makers but no influencer or practitioner. With three equally contributing roles and a default threshold of one member per role, its completeness score is about 33%. Adding another decision maker does not fill the missing roles; review the template's completeness settings to determine the coverage needed.
+The example group has two decision makers but no influencer or practitioner. With three equally contributing roles and a default threshold of one member per role, its completeness score is about 33%. Adding another decision maker does not fill the missing roles; to determine the coverage needed, review the template completeness settings.
 
 For more information, see [_Buying groups_](https://experienceleague.adobe.com/en/docs/journey-optimizer-b2b/user/accounts/buying-groups/buying-groups-overview) in the user guide.
